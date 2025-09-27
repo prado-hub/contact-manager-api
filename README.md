@@ -27,7 +27,6 @@ construa uma API REST para gerenciamento de clientes e seus contatos. Cada clien
 	3. DTO(ContatoResponse,ContatoRequest)
 	4. DTO(ClienteResponse,ClienteRequest)
 - Testes automatizados
-- Documentação com Swagger ✅
 
 **Tecnologias usadas:**
 - Java 21
